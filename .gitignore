@@ -1,0 +1,27 @@
+# Documento interno de revisão: NÃO publicar
+GITHUB_PUBLIC_SECURITY_AUDIT.md
+
+# Segredos e credenciais (nunca devem entrar neste repositório)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*
+
+# Binários e pacotes (instaladores não são publicados aqui)
+*.exe
+*.msi
+*.dll
+*.zip
+*.7z
+*.pdb
+
+# Arquivos de sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
