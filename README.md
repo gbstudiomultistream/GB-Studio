@@ -76,7 +76,7 @@ Doações pelo **LivePix** também entram no feed, nos alertas e nas metas.
 ## Requisitos
 
 - **Windows** 64 bits.
-- **OBS Studio 31** ou superior. A tela vertical e os clipes verticais pedem o **OBS Studio 31.1** ou superior.
+- **OBS Studio 31.1** ou superior.
 - **Assinatura ativa** (ou período de teste concedido pelo GB Studio).
 - Contas nas plataformas em que você transmite. O LivePix é opcional.
 - Internet com **envio (upload)** suficiente para a soma das saídas que você ligar.

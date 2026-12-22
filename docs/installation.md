@@ -2,7 +2,7 @@
 
 ## Antes de começar
 
-Confira os [requisitos](requirements.md). Você vai precisar de uma assinatura ativa (ou período de teste) e do OBS Studio 31 ou superior, no Windows 64 bits.
+Confira os [requisitos](requirements.md). Você vai precisar de uma assinatura ativa (ou período de teste) e do OBS Studio 31.1 ou superior, no Windows 64 bits.
 
 ## Instalar
 

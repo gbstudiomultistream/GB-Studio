@@ -4,6 +4,23 @@ Aqui estão as mudanças mais recentes do plugin, escritas pelo que você perceb
 
 Todas as versões abaixo foram lançadas em dezembro de 2026. As versões anteriores não estão listadas aqui.
 
+## 1.0.41
+
+- **Visual novo** nos docks e nas janelas: cada plataforma tem a sua cor e tudo se ajusta melhor a docks estreitos.
+- **Configurações:** a página Geral mostra o caminho da live, do OBS até cada plataforma, e Saídas principais mostra quanto da sua internet a live usa.
+- **Live e gravação** em duas abas: Qualidade do OBS e Cenas prontas, com prévia grande antes de criar.
+- **Guia de início** para conectar as contas, montar os painéis e pôr as fontes na cena. Também abre em Configurações > Ajuda.
+- **Temas com nome:** Aurora (verde, antes Original) e Prisma (uma cor para cada painel, antes Cores). Os dois podem valer para o OBS inteiro.
+- O GB Studio agora precisa do **OBS Studio 31.1** ou superior.
+
+## 1.0.40
+
+- **Painéis prontos:** 7 modelos para arrumar os docks do OBS em um clique, com **Voltar ao meu layout**.
+- **Alertas por tipo:** seguidores, inscrições, doações e outros podem ter tamanho e lugar próprios na cena.
+- **Adicionar outro:** repita o chat, o contador, as metas, o QR do Pix ou o quadro do Jukebox na mesma cena.
+- **Importar do Aitum Vertical** no dock TikTok Vertical.
+- **Saídas verticais:** formato 16:9 ou 9:16 em cada saída.
+
 ## 1.0.39
 
 - **Na tela da live**, no dock Controles: Chat, Espectadores, Alertas, Metas e QR do Pix viram quadrados. Um clique põe a fonte na cena atual, e o quadrado fica verde quando ela já está na cena. Clique de novo para ver as opções, como mostrar um exemplo ou esconder o chat na hora.

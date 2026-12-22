@@ -3,8 +3,8 @@
 ## Sistema
 
 - **Windows** 64 bits.
-- **OBS Studio 31** ou superior.
-- A **tela vertical** (TikTok Vertical) e os **clipes verticais** pedem o **OBS Studio 31.1** ou superior. Em versões anteriores, o plugin avisa e o resto continua funcionando.
+- **OBS Studio 31.1** ou superior.
+- Até a versão 1.0.40, o OBS 31.0 era aceito, sem a tela vertical e sem os clipes verticais.
 
 ## Conta e assinatura
 
