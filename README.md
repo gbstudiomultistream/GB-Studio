@@ -129,7 +129,7 @@ Os guias completos também estão no site: [multistream no OBS](https://gbstudio
 
 - **Discord:** [entre na comunidade](https://discord.gg/epSuB8X3yV) para tirar dúvidas, acompanhar novidades e falar com a equipe.
 - **E-mail:** [contato@gbstudio.app](mailto:contato@gbstudio.app)
-- **Instagram:** [@gbstudioobs](https://www.instagram.com/gbstudioobs/)
+- **Redes sociais (@gbstudioapp):** [YouTube](https://www.youtube.com/@gbstudioapp) · [Instagram](https://www.instagram.com/gbstudioapp/) · [TikTok](https://www.tiktok.com/@gbstudioapp) · [Threads](https://www.threads.com/@gbstudioapp) · [Facebook](https://www.facebook.com/gbstudioapp)
 - **Novidades das versões:** [CHANGELOG](CHANGELOG.md) · **Direção do produto:** [ROADMAP](ROADMAP.md)
 - **Segurança:** veja [SECURITY.md](SECURITY.md) para reportar uma vulnerabilidade.
 
